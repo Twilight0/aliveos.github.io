@@ -62,8 +62,8 @@ everywhere, not just on a list of lucky cards.
 To keep this pace sustainable, funding is now public in all four
 repositories, through GitHub Sponsors and Open Collective:
 
-- GitHub Sponsors: https://github.com/sponsors/Twilight0
-- Open Collective: https://opencollective.com/nouveau-dkms
+- GitHub Sponsors: [github.com/sponsors/Twilight0](https://github.com/sponsors/Twilight0)
+- Open Collective: [opencollective.com/nouveau-dkms](https://opencollective.com/nouveau-dkms)
 
 To be transparent about where the money goes: it mainly covers the
 **research** behind reverse engineering and validating driver behavior on
